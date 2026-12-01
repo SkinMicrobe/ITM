@@ -1,54 +1,56 @@
-input_folder='/mnt/DATA2/TCGA-SKCM/03-fastp/01-data'
-output_folder='/mnt/DATA1/GEO/04-bowtie2'
+#!/bin/bash
+exit 2
 
-db_bowtie2='/root/1-Biosoft/DB/GRCh38_noalt_as/GRCh38_noalt_as'
+input_folder="${INPUT_DIR}"
+output_folder="${OUTPUT_DIR}"
 
-# 创建输出文件夹（如果不存在）
+
+# Create the output directory if needed
 mkdir -p $output_folder
 
-# 设置批次大小
+# Set the batch size
 batch_size=1
 
-# 计数器
+# Counter
 count=0
 
-# 遍历文件夹中的所有fastq文件
-for file in "$input_folder"/*.rna_seq.genomic.gdc_realn_fastp_R1.fastq.gz; do
-    # 获取文件名和路径
+# Iterate over the input FASTQ files
+for file in "$input_folder"/*_R1.fastq.gz; do
+    # Get the filename
     filename=$(basename "$file")
-    # 提取文件名前第一个.前的部分
+    # Take the filename prefix before the first period
     file_prefix="${filename%%.*}"
-    
-    # 指定输出路径和文件名
+
+    # Set the output paths and filenames
     output="${file_prefix}_host_remove"
     output_R1="${output}_R1.fastq.gz"
     output_R2="${output}_R2.fastq.gz"
-    
-    # 检查是否已经存在解析的文件
+
+    # Check whether both output files already exist
     if [[ -e "$output_folder/$output_R1" ]] && [[ -e "$output_folder/$output_R2" ]]; then
-        echo "跳过文件 ${output_R1} 和 ${output_R2}，因为它们已经存在。"
+        echo "Skipping ${output_R1} and ${output_R2} because both files already exist."
         continue
     fi
-    
-    # 构建第二端fastq文件的路径
-    input_R2="$input_folder/${file_prefix}.rna_seq.genomic.gdc_realn_fastp_R2.fastq.gz"
-    
-    # 运行Bowtie2
-    bowtie2 -p 45 --quiet -x "$db_bowtie2" -1 "$file" -2 "$input_R2" --un-conc-gz "$output_folder/$output" --no-unal
-    
-    # 重命名生成的host-sequence free样本
+
+    # Set the path to the second FASTQ file
+    input_R2="${MATE_INPUT}"
+
+    # Run Bowtie2
+    bowtie2 -p 45 --quiet
+
+    # Rename the output files from host filtering
     mv "$output_folder/$output.1" "$output_folder/$output_R1"
     mv "$output_folder/$output.2" "$output_folder/$output_R2"
-    
-    # 增加计数器
+
+    # Increment the counter
     ((count++))
-    
-    # 检查计数器是否达到批次大小，如果达到则等待所有进程完成
+
+    # Wait for all processes when the batch size is reached
     if [ "$count" -eq "$batch_size" ]; then
         wait
         count=0
     fi
 done
 
-# 确保等待剩余的进程完成
+# Wait for any remaining processes
 wait

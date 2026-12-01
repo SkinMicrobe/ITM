@@ -1,42 +1,20 @@
 #!/bin/bash
+exit 2
 
-# 定义源目录、目标目录和匹配关系文件路径
-SOURCE_DIR="/mnt/DATA2/GEO/01-raw/10"
-TARGET_DIR="/mnt/DATA2/GEO/01-raw/10cat/"
-MATCH_FILE="/mnt/DATA2/GEO/01-raw/10-cat_seq.txt"
 
-# 确保目标目录存在
+# Set the source directory, target directory and mapping file path
+SOURCE_DIR="${FASTQ_INPUT_DIR:?Specify the input directory}"
+TARGET_DIR="${FASTQ_OUTPUT_DIR:?Specify the output directory}"
+MATCH_FILE="${SAMPLE_MAP:?Specify the mapping file}"
+
+# Create the target directory if necessary
 mkdir -p "$TARGET_DIR"
 
-# 初始化文件描述符列表
+# Initialize the file descriptor map
 declare -A FD_MAP
 
-# 读取匹配文件并处理每一行
-while IFS=$'\t' read -r SAMPLE_NAME FASTQ_FILE; do
-    # 根据样本名和文件名中的_1或_2后缀，确定目标文件名
-    if [[ $FASTQ_FILE =~ _1.fastq.gz ]]; then
-        TARGET_FASTQ="$TARGET_DIR/${SAMPLE_NAME}_merged_1.fastq.gz"
-    elif [[ $FASTQ_FILE =~ _2.fastq.gz ]]; then
-        TARGET_FASTQ="$TARGET_DIR/${SAMPLE_NAME}_merged_2.fastq.gz"
-    else
-        echo "Warning: File name does not match expecy6ted pattern: $FASTQ_FILE"
-        continue
-    fi
-    
-    # 如果目标文件的文件描述符尚未打开，那么打开它
-    if [ -z "${FD_MAP[$TARGET_FASTQ]}" ]; then
-        exec {FD}>"$TARGET_FASTQ"
-        FD_MAP["$TARGET_FASTQ"]=$FD
-    else
-        FD=${FD_MAP["$TARGET_FASTQ"]}
-    fi
-    
-    # 将文件内容追加到目标文件
-    cat "$SOURCE_DIR/$FASTQ_FILE" >&$FD
-    
-done < "$MATCH_FILE"
 
-# 关闭所有打开的文件描述符
+# Close all open file descriptors
 for FD in ${FD_MAP[@]}; do
     exec {FD}>&-
 done

@@ -28,10 +28,10 @@ Perform read trimming and quality filtering using fastp (v0.23.4) to remove low-
 Align reads to the human reference genome GRCh38.p14 using bowtie2 (v2.5.2) to remove human-origin sequences.
 
 ### Step 4 – Second Host Removal (CHM13) (`04-bowtie2_chm`)
-Align the remaining reads to the CHM13 v2.0 telomere-to-telomere (T2T) human reference using bowtie2 (v2.5.2) for deeper host sequence depletion.
+Align the remaining reads to the CHM13 telomere-to-telomere (T2T) human reference using bowtie2 (v2.5.2) for deeper host sequence depletion.
 
 ### Step 5 – Taxonomic Classification & Quantitation (`05-kraken_beacken`)
-Classify microbial reads using Kraken2 (v2.1.3) with the PlusPF (2024.1.12) database.  
+Classify microbial reads using Kraken2 (v2.1.3) with kraken reference database.  
 Refine species-level abundance estimates using Bracken for more accurate microbial quantitation.
 
 ### Step 6 – Contamination Removal (`06-Decontam`)

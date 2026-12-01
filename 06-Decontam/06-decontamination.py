@@ -40,13 +40,13 @@ def compress_to_gz(file_path):
     else:
         print(f"File {file_path} not found or invalid. Compression skipped.")
 
-def rmc_extract_microbiome_reads(sample_info, is_single_end=False, itm_path=None):
+def rmc_extract_microbiome_reads(sample_info, is_single_end=None, itm_path=None):
     """
     Extract microbiome reads for a given sample.
 
     Args:
         sample_info (tuple): A tuple containing sample information.
-        is_single_end (bool): Whether to process single-end data. Default is False.
+        is_single_end (bool): Read layout supplied for the sample.
         itm_path (str): Path to ITMtools. Default is None.
     """
     sample_id, fastq_r1, kraken_output, output_r1, output_r3, output_r4, path4_ku1, path6_rcr = sample_info
@@ -58,26 +58,13 @@ def rmc_extract_microbiome_reads(sample_info, is_single_end=False, itm_path=None
         print(f">>> Sample {sample_id} already processed. Skipping...")
         return
 
-    conta_file = os.path.join(itm_path, "itm_helper", "conta_list.txt")
-    with open(conta_file, "r") as file:
-        lines = file.readlines()
-    second_column = [line.strip().split()[1] for line in lines if len(line.strip().split()) > 1]
-    
-    # Filter out any non-integer values
-    conta_ls = [taxid for taxid in second_column if taxid.isdigit()]
 
     print_colorful_message(f">>> Running decontamination process for sample {sample_id}...", "cyan")
 
-    if is_single_end:
-        process_args = ["python", os.path.join(itm_path, "itm_helper", "extract_kraken_reads.py"),
-                        "-k", kraken_output, "-U", fastq_r1, "-o", output_r1,
-                        "--taxid", *conta_ls, "--exclude", "--include-children", "-r", report_file]
-    else:
-        fastq_r2 = fastq_r1.replace("_mr_1.fastq.gz", "_mr_2.fastq.gz")
-        process_args = ["python", os.path.join(itm_path, "itm_helper", "extract_kraken_reads.py"),
-                        "-k", kraken_output, "-s1", fastq_r1, "-s2", fastq_r2, "-o", output_r3, "-o2", output_r4,
-                        "--taxid", *conta_ls, 
-                        "--exclude", "--include-children", "-r", report_file]
+    extraction_args = None
+    if extraction_args is None:
+        raise NotImplementedError()
+    process_args = ["python", os.path.join(itm_path, "itm_helper", "extract_kraken_reads.py"), *extraction_args]
 
     # Check if all required arguments are not None
     process_args = [arg for arg in process_args if arg is not None]
@@ -101,7 +88,7 @@ def rmc_extract_microbiome_reads(sample_info, is_single_end=False, itm_path=None
         print(f"Error occurred while processing sample {sample_id}.")
 
 
-def step5_decontamination(path5_mr, path4_ku1, path6_rcr, itm_path, batch_size=1, is_single_end=False):
+def step5_decontamination(path5_mr, path4_ku1, path6_rcr, itm_path, batch_size=1, is_single_end=None):
     """
     Extract microbiome reads from Kraken2 output.
 
@@ -111,8 +98,11 @@ def step5_decontamination(path5_mr, path4_ku1, path6_rcr, itm_path, batch_size=1
         path6_rcr (str): Path to extracted microbiome reads.
         itm_path (str): Path to ITMtools.
         batch_size (int): Number of samples to process simultaneously. Default is 1.
-        is_single_end (bool): Whether to process single-end data. Default is False.
+        is_single_end (bool): Read layout supplied for the sample.
     """
+
+    if is_single_end is None:
+        raise ValueError()
 
     print("   ")
     print_colorful_message("#########################################################", "blue")
@@ -174,7 +164,6 @@ if __name__ == "__main__":
     parser.add_argument("--path6_rcr", type=str, help="Path to decontaminat microbiome reads")
     parser.add_argument("--itm_path", type=str, help="Path to ITMtools")
     parser.add_argument("--batch_size", type=int, default=1, help="Number of samples to process simultaneously")
-    parser.add_argument("--se", action="store_true", help="Use single-end processing. Default is paired-end.")
     args = parser.parse_args()
 
-    step5_decontamination(args.path5_mr, args.path4_ku1, args.path6_rcr, args.itm_path, args.batch_size, args.se)
+    parser.exit(2)

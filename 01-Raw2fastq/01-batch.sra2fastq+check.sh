@@ -1,26 +1,28 @@
 #!/bin/bash
+exit 2
 
-input_folder="/mnt/DATA1/GEO/01-data/1/"
-output_folder="/mnt/DATA2/GEO/02-fastq/1-2479/"
+
+input_folder="${SRA_INPUT_DIR:?Specify the input directory}"
+output_folder="${FASTQ_OUTPUT_DIR:?Specify the output directory}"
 temp_folder="/mnt/DATA2/temp/"
 
-# 创建输出文件夹（如果不存在）
+# Create the output directory if necessary
 mkdir -p "$output_folder"
-# 创建临时文件夹（如果不存在）
+# Create the temporary directory if necessary
 mkdir -p "$temp_folder"
 
-# 查找所有 .sra 文件，包括子目录中的文件
+# Find all .sra files, including those in subdirectories
 find "$input_folder" -name "*.sra" | while read -r sra_file; do
-    # 检查是否是文件
+    # Check that the path is a regular file
     if [[ -f "$sra_file" ]]; then
-        # 获取文件名（不含扩展名）
+        # Get the file name without its extension
         filename=$(basename -- "$sra_file")
         filename_noext="${filename%.sra}"
 
-        # 指定未压缩的输出文件路径
+        # Set the output path prefix for uncompressed files
         output_file_prefix="$output_folder/${filename_noext}"
 
-        # 检查输出文件是否存在
+        # Check whether output files already exist
         output_exists=false
         for fastq_file in "${output_file_prefix}"*.fastq.gz; do
             if [[ -f "$fastq_file" ]]; then
@@ -34,10 +36,9 @@ find "$input_folder" -name "*.sra" | while read -r sra_file; do
             continue
         fi
 
-        # 执行转换，并指定输出目录和临时文件目录
-        /root/1-Biosoft/sratoolkit.3.1.0-ubuntu64/bin/fasterq-dump "$sra_file" --split-3 -p -e 96 -O "$output_folder" --temp "$temp_folder"
+        # Run the conversion using the specified output and temporary directories
+        /root/1-Biosoft/sratoolkit.3.1.0-ubuntu64/bin/fasterq-dump "$sra_file" -p -e 96 -O "$output_folder" --temp "$temp_folder"
 
-        # 压缩输出文件。假设 `--split-3` 会产生 1 到 3 个 fastq 文件
         for fastq_file in "${output_file_prefix}"*.fastq; do
             if [[ -f "$fastq_file" ]]; then
                 pigz -p 96 "$fastq_file"
@@ -48,14 +49,14 @@ find "$input_folder" -name "*.sra" | while read -r sra_file; do
     fi
 done
 
-# 统计未完成转换的 .sra 文件
-echo "未完成转换的 .sra 文件："
+# List .sra files without converted output
+echo ".sra files without converted output:"
 find "$input_folder" -name "*.sra" | while read -r sra_file; do
     filename=$(basename -- "$sra_file")
     filename_noext="${filename%.sra}"
     output_file_prefix="$output_folder/${filename_noext}"
     
-    # 检查是否存在对应的 .fastq.gz 文件
+    # Check for corresponding .fastq.gz files
     fastq_files_count=$(find "${output_file_prefix}"*.fastq.gz 2>/dev/null | wc -l)
     if [ "$fastq_files_count" -eq 0 ]; then
         echo "$sra_file"
