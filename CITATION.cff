@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Mo
+    given-names: Chencheng
+title: "ITM: Intra-Tumoral Microbiome Analysis Pipeline"
+version: 1.0.0
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/SkinMicrobe/ITM"
+abstract: >-
+  Pipeline for intra-tumoral microbiome analysis from whole-genome sequencing
+  data. Integrates two-step host sequence removal (GRCh38.p14 and CHM13 v2.0),
+  species-level taxonomic classification (Kraken2 + Bracken), and multi-center
+  contamination filtering (decontam), producing final microbiome abundance
+  tables for large-scale, cross-cohort studies.
+keywords:
+  - microbiome
+  - metagenomics
+  - intra-tumoral microbiome
+  - host depletion
+  - contamination removal
