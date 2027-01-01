@@ -1,0 +1,500 @@
+"Streptococcus" 1301
+"Mycobacterium" 1763
+"Staphylococcus" 1279
+"Sphingomonas" 13687
+"Massilia" 149698
+"Micrococcus" 1269
+"Caulobacter" 75
+"Rhodococcus" 1661425
+"Asticcacaulis" 76890
+"Stenotrophomonas" 40323
+"Brevundimonas" 41275
+"Pelomonas" 93681
+"Cupriavidus" 106589
+"Curvibacter" 281915
+"Variovorax" 34072
+"Dyadobacter" 120831
+"Beijerinckia" 532
+"Geodermatophilus" 1860
+"Aquabacterium" 92793
+"Aurantimonas" 182269
+"Bosea" 169215
+"Bradyrhizobium" 374
+"Craurococcus" 77583
+"Devosia" 46913
+"Hoeflea" 274591
+"Mesorhizobium" 68287
+"Novosphingobium" 165696
+"Paracoccus" 249411
+"Pedomicrobium" 47494
+"Phyllobacterium" 28100
+"Rhizobium" 379
+"Sphingobium" 165695
+"Sphingopyxis" 165697
+"Acidovorax" 12916
+"Azoarcus" 12960
+"Azospira" 146937
+"Duganella" 75654
+"Herbaspirillum" 963
+"Janthinobacterium" 29580
+"Limnobacter" 131079
+"Methylophilus" 16
+"Methyloversatilis" 378210
+"Polaromonas" 52972
+"Ralstonia" 48736
+"Schlegelella" 196013
+"Sulfuritalea" 1054211
+"Undibacterium" 401469
+"Enhydrobacter" 212791
+"Nevskia" 64001
+"Pseudoxanthomonas" 83618
+"Psychrobacter" 497
+"Xanthomonas" 338
+"Aeromicrobium" 2040
+"Arthrobacter" 1663
+"Beutenbergia" 84756
+"Brevibacterium" 1696
+"Curtobacterium" 2034
+"Janibacter" 53457
+"Microlunatus" 29404
+"Patulibacter" 361607
+"Brevibacillus" 55080
+"Brochothrix" 2755
+"Paenibacillus" 44249
+"Chryseobacterium" 59732
+"Flavobacterium" 237
+"Hydrotalea" 1004300
+"Niastella" 354354
+"Olivibacter" 376469
+"Pedobacter" 84567
+"Deinococcus" 1298
+"Afipia" 1033
+"Comamonas" 283
+"Delftia" 80865
+"Leptothrix" 1907117
+"Oxalobacter" 846
+"Acinetobacter" 469
+"Dietzia" 37914
+"Kocuria" 57493
+"Microbacterium" 33882
+"Propionibacterium" 1743
+"Tsukamurella" 2060
+"Bacillus" 55087
+"Methylobacterium" 407
+"Ochrobactrum" 528
+"Roseomonas" 125216
+"Burkholderia" 32008
+"Kingella" 32257
+"Enterobacter" 547
+"Escherichia" 561
+"Pseudomonas" 286
+"Corynebacterium" 1716
+"Abiotrophia" 46123
+"Facklamia" 66831
+"Wautersiella" 343873
+"Waddlia" 71666
+"Pseudoalteromonas" 53246
+"Piscirickettsia" 1237
+"Sulfolobus" 2284
+"Candidatus_Pelagibacter" 198251
+"Alcanivorax" 59753
+"Paraburkholderia" 1822464
+"Clostridium" 1485
+"Porphyromonas" 836
+"Ensifer" 106591
+"Idiomarina" 135575
+"Coxiella" 1260513
+"Fusobacterium" 848
+"Cyanothece" 43988
+"Pontibacillus" 289201
+"Acidibacillus" 1765682
+"Yersinia" 444888
+"Fischerella" 1190
+"Necropsobacter" 908284
+"Methanosarcina" 2207
+"Gulbenkiania" 397456
+"Pseudovibrio" 258255
+"Phaeobacter" 302485
+"Paenisporosarcina" 651660
+"Azospirillum" 191
+"Clostridioides" 1870884
+"Alteromonas" 226
+"Borrelia" 138
+"Weissella" 46255
+"Buchnera" 46073
+"Chthoniobacter" 295577
+"Gemella" 1378
+"Pectobacterium" 122277
+"Atopobium" 1380
+"Jeotgalibaca" 1470540
+"Brachyspira" 29521
+"Methanococcus" 2184
+"Formosa" 225842
+"Jannaschia" 188905
+"Candidatus_Jettenia" 360731
+"Bifidobacterium" 1678
+"Lactococcus" 1357
+"Photobacterium" 657
+"Leptotrichia" 32067
+"Oceanobacter" 196079
+"Anabaena" 1163
+"Tolypothrix" 111782
+"Chamaesiphon" 217161
+"Avibacterium" 292486
+"Bartonella" 773
+"Cyprinivirus" 692606
+"Xenorhabdus" 626
+"Acidiphilium" 522
+"Circovirus" 39725
+"Tepidimonas" 114248
+"Roseolovirus" 40272
+"Carnobacterium" 2747
+"Bilophila" 35832
+"Thermogemmatispora" 768669
+"Edaphobacter" 388463
+"Borreliella" 64895
+"Oscillatoria" 1158
+"Oscillibacter" 459786
+"Aminiphilus" 290731
+"Alcaligenes" 507
+"Rhizobacter" 212743
+"Verminephrobacter" 364316
+"Microcystis" 1125
+"Rhodopseudomonas" 1073
+"Alphabaculovirus" 558016
+"Dehalobacter" 56112
+"Natrialba" 63742
+"Ruminococcus" 1263
+"Lysinibacillus" 400634
+"Ictalurivirus" 172653
+"Tospovirus" 2560196
+"Cellulosimicrobium" 157920
+"Conchiformibius" 334107
+"Scytonema" 1203
+"Dysgonomonas" 156973
+"Lachnoanaerobaculum" 1164882
+"Anaerosalibacter" 1347386
+"Candidatus_Nitrosocosmicus" 1826864
+"Lacinutrix" 291183
+"Dokdonia" 326319
+"Psychromonas" 67572
+"Sporocytophaga" 1011
+"Geitlerinema" 63132
+"Psychroflexus" 83612
+"Edwardsiella" 132406
+"Gardnerella" 2701
+"Coccolithovirus" 346673
+"Candidatus_Protochlamydia" 282132
+"Myroides" 76831
+"Moritella" 58050
+"Sphaerochaeta" 399320
+"Moraxella" 475
+"Enterovibrio" 188143
+"T7likevirus" 110456
+"Candidatus_Phytoplasma" 33926
+"Erysipelothrix" 1647
+"Plesiomonas" 702
+"Trichodesmium" 1205
+"Nodularia" 1830174
+"Calothrix" 1186
+"Leptolyngbya" 47251
+"Odoribacter" 283168
+"Phaeovirus" 181085
+"Barnesiella" 397864
+"Rhodomicrobium" 1068
+"Cylindrospermum" 56106
+"Morganella" 108061
+"Paraprevotella" 577309
+"Niveispirillum" 1543704
+"Haladaptatus" 367188
+"Bdellovibrio" 958
+"Providencia" 586
+"Haloferax" 2251
+"Pseudanabaena" 1152
+"Salinibacterium" 235888
+"Megasphaera" 906
+"Hungatella" 1649459
+"Halothece" 76023
+"Photorhabdus" 29487
+"Trabulsiella" 158851
+"Polaribacter" 52959
+"Sphingobacterium" 28453
+"Akkermansia" 239934
+"Betabaculovirus" 558017
+"Methylocystis" 133
+"Rhodovulum" 34008
+"Hyalangium" 224455
+"Diplorickettsia" 59195
+"Methanosalsum" 196136
+"Candidatus_Cardinium" 273135
+"Methanolobus" 2220
+"Cystobacter" 42
+"Cytophaga" 978
+"Imtechella" 1165076
+"Macavirus" 548687
+"Percavirus" 548688
+"Blattabacterium" 34098
+"Empedobacter" 59734
+"Rhodopirellula" 265488
+"Haloquadratum" 293431
+"Nitrosomonas" 914
+"Persicobacter" 59740
+"Gorillibacterium" 1689250
+"Methanococcoides" 2225
+"Bergeyella" 59735
+"Anaeromyxobacter" 161492
+"Methanomethylovorans" 101191
+"Hydrogenobaculum" 168657
+"Aviadenovirus" 10552
+"Butyricimonas" 574697
+"Glossinavirus" 1285591
+"Spirulina" 551299
+"Ktedonobacter" 363276
+"Arthrospira" 35823
+"Rivularia" 2023769
+"Lyngbya" 28073
+"Acetobacterium" 33951
+"Aliivibrio" 511678
+"Bizionia" 283785
+"Mobiluncus" 2050
+"Gilvimarinus" 940550
+"Oenococcus" 46254
+"Methanothermococcus" 155862
+"Varicellovirus" 10319
+"Lutibacter" 358023
+"Solirubrobacter" 207599
+"Paraglaciecola" 1621534
+"Iridovirus" 10487
+"Alloscardovia" 419014
+"Mucilaginibacter" 423349
+"Endozoicomonas" 305899
+"Gillisia" 244698
+"Planktothrix" 54304
+"Candidatus_Schmidhempelia" 1505768
+"Oceanibulbus" 60136
+"Desulfitobacterium" 36853
+"Rhodoplanes" 29407
+"Chlorobium" 1091
+"Ascovirus" 43680
+"Nitrococcus" 35796
+"Haliea" 475794
+"Rhodanobacter" 75309
+"Gelidibacter" 49279
+"Chrysovirus" 11014
+"Geoalkalibacter" 392332
+"Aphanizomenon" 1175
+"Moorea" 1155738
+"Herminiimonas" 303379
+"Desulfosporosinus" 79206
+"Nodosilinea" 1120752
+"Pannonibacter" 227873
+"Cellulophaga" 104264
+"Glaciibacter" 501022
+"Neochlamydia" 112987
+"Wigglesworthia" 51228
+"Buttiauxella" 82976
+"Methylocapsa" 184923
+"Raphidiopsis" 244599
+"Prochlorothrix" 1222
+"Avipoxvirus" 10260
+"Candidatus_Hamiltonella" 568987
+"Caldithrix" 187144
+"Desulfotignum" 115780
+"Parachlamydia" 83551
+"Leclercia" 83654
+"Kordia" 221065
+"Lamprocystis" 424207
+"Sulfuricella" 935200
+"Tamlana" 393005
+"Thiohalocapsa" 85079
+"Glutamicibacter" 1742989
+"Gluconobacter" 441
+"Stenoxybacter" 422440
+"Microcoleus" 44471
+"Methanocaldococcus" 196118
+"Gloeocapsa" 102231
+"Candidatus_Glomeribacter" 224135
+"Desulfobacterium" 2295
+"Methanomicrobium" 2204
+"Syntrophaceticus" 862071
+"Moellerella" 158848
+"Fibrisoma" 861913
+"Mesoflavibacter" 444051
+"Bhargavaea" 941338
+"Orientia" 69474
+"Candidatus_Azobacteroides" 511434
+"Thiorhodococcus" 57488
+"Methanocorpusculum" 2192
+"Microbulbifer" 48073
+"Oleispira" 188907
+"Crinalium" 241421
+"Alkaliphilus" 114627
+"Commensalibacter" 1079922
+"Glaciecola" 89404
+"Verrucomicrobium" 2735
+"Winogradskyella" 286104
+"Halobiforma" 203193
+"Catabacter" 990721
+"Teredinibacter" 2425
+"Anditalea" 1494913
+"Chitinophaga" 79328
+"Aequorivita" 153265
+"Cedecea" 158483
+"Trichormus" 264688
+"Petrotoga" 28236
+"Anaerovorax" 109326
+"Levyella" 1715798
+"Aphanocapsa" 1119
+"Candidatus_Methanoplasma" 1607807
+"C2likevirus" 186532
+"Syntrophobotulus" 51196
+"Negevirus" 1307798
+"Ephemerovirus" 32613
+"Betalipothrixvirus" 341940
+"Solendovirus" 1232640
+"Rotavirus" 10912
+"Rubivirus" 11040
+"Tetrasphaera" 2953741
+"Candidatus_Liberibacter" 34019
+"Candidatus_Blochmannia" 203804
+"Metarhizium anisopliae" 5530
+"Paraphaeosphaeria" 125369
+"Malassezia globosa" 76773
+"Agaricus bisporus" 5341
+"Trichosporon asahii" 82508
+"Sordaria macrospora" 5147
+"Fusarium pseudograminearum" 101028
+"Malassezia sympodialis" 76777
+"Botrytis cinerea" 40559
+"Parastagonospora nodorum" 13684
+"Fusarium verticillioides" 117187
+"Pseudocercospora fijiensis" 1873960
+"Exophiala oligosperma" 215243
+"Malassezia pachydermatis" 77020
+"Leptosphaeria maculans" 5022
+"Zymoseptoria tritici" 1047171
+"Marssonina brunnea" 698440
+"Moesziomyces antarcticus" 84753
+"Tremella mesenterica" 5217
+"Alternaria alternata" 5599
+"Penicillium rubens" 1108849
+"Melampsora larici-populina" 370927
+"Pseudogymnoascus destructans" 655981
+"Debaryomyces hansenii" 4959
+"Phycomyces blakesleeanus" 4837
+"Tilletiaria anomala" 5281
+"Pneumocystis carinii" 4754
+"Cladophialophora yegresii" 470704
+"Beauveria bassiana" 176275
+"Coniosporium apollinis" 61459
+"Yarrowia lipolytica" 4952
+"Puccinia graminis" 5297
+"Purpureocillium lilacinum" 33203
+"Aspergillus nidulans" 162425
+"Cordyceps fumosorosea" 114497
+"Nematocida parisii" 586133
+"Bipolaris oryzae" 101162
+"Trichoderma gamsii" 398673
+"Pochonia chlamydosporia" 280754
+"Kwoniella dejecticola" 324770
+"Penicillium polonicum" 60169
+"Metarhizium robertsii" 568076
+"Pyrenophora tritici-repentis" 45151
+"Hyphopichia burtonii" 717740
+"Aureobasidium subglaciale" 1042127
+"Fusarium circinatum" 48490
+"Komagataella phaffii" 460519
+"Fusarium mangiferae" 192010
+"Didymella pinodes" 749589
+"Schizophyllum commune" 5334
+"Zasmidium cellare" 395010
+"Paraphaeosphaeria sporulosa" 1460663
+"Metarhizium acridum" 92637
+"Epichloe festucae" 35717
+"Hirsutella minnesotensis" 332947
+"Epichloe typhina" 5113
+"Rhynchosporium secalis" 38038
+"Rhynchosporium orthosporum" 210010
+"Rhynchosporium commune" 914237
+"Rhynchosporium agropyri" 914238
+"Pyricularia oryzae" 318829
+"Zygosaccharomyces rouxii" 4956
+"Eremothecium gossypii" 33169
+"Grosmannia clavigera" 226899
+"Laccaria bicolor" 29883
+"Gaeumannomyces tritici" 36779
+"Schizosaccharomyces japonicus" 4897
+"Verticillium alfalfae" 1051613
+"Tuber melanosporum" 39416
+"Trichoderma virens" 29875
+"Spizellomyces punctatus" 109760
+"Ogataea parapolymorpha" 1005962
+"Vavraia culicis" 103449
+"Batrachochytrium dendrobatidis" 109871
+"Thermothielavioides terrestris" 2587410
+"Tetrapisispora phaffii" 113608
+"Fomitiporia mediterranea" 208960
+"Dichomitus squalens" 114155
+"Phanerochaete carnosa" 231932
+"Fibroporia radiculosa" 599839
+"Bipolaris sorokiniana" 45130
+"Kazachstania naganishii" 588726
+"Bipolaris maydis" 5016
+"Exserohilum turcicum" 93612
+"Endocarpon pusillum" 364733
+"Kwoniella mangrovensis" 463800
+"Kwoniella bestiolae" 324769
+"Kuraishia capsulata" 317047
+"Capronia epimyces" 43228
+"Mixia osmundae" 34349
+"Exophiala aquamarina" 1033840
+"Ordospora colligata" 174685
+"Fonsecaea multimorphosa" 979981
+"Nosema ceranae" 40302
+"Saccharomyces eubayanus" 1080349
+"Phialophora attinorum" 1664694
+"Pseudogymnoascus verrucosus" 342668
+"Penicillium arizonense" 1835702
+"Colletotrichum orchidophilum" 1209926
+"Diplodia corticola" 236234
+"Penicilliopsis zonata" 41063
+"Saccharomyces paradoxus" 27291
+"Lobosporangium transversale" 64571
+"Postia placenta" 104341
+"Wickerhamiella sorbophila" 45607
+"Cercospora beticola" 122368
+"Hyaloscypha bicolor" 2482752
+"Amorphotheca resinae" 5101
+"Ceraceosorus guamensis" 1522189
+"Meira miltonrushii" 1280837
+"Jaminaea rosea" 1569628
+"Acaromyces ingoldii" 215250
+"Aspergillus sclerotioniger" 319627
+"Aspergillus eucalypticola" 1340029
+"Aspergillus heteromorphus" 51019
+"Aspergillus saccharolyticus" 979771
+"Aspergillus costaricensis" 319631
+"Fusarium coffeatum" 231269
+"Venustampulla echinocandica" 2656787
+"Sodiomyces alkalinus" 1302862
+"Sparassis crispa" 139825
+"Apiotrichum porosum" 105984
+"Phialemoniopsis curvata" 1093900
+"Pyricularia grisea" 148305
+"Synchytrium microbalum" 1806994
+"Lachnellula hyalina" 1316788
+"Kwoniella shandongensis" 1734106
+"Daldinia childiae" 326645
+"Colletotrichum fructicola" 690256
+"Dissoconium aciculare" 112489
+"Aaosphaeria arxii" 1450171
+"Dothidotthia symphoricarpi" 548649
+"Neohortaea acidophila" 245834
+"Lindgomyces ingoldianus" 673940
+"Mytilinidion resinicola" 574789
+"Pseudovirgaria hyperparasitica" 470096
+"Aplosporella prunicola" 462254
+"Trematosphaeria pertusa" 390896
+"Westerdykella ornata" 318751
+"Didymella exigua" 100019
+"Saprochaete ingens" 2606893
